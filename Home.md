@@ -79,7 +79,7 @@
 	- checkout branch develop-microservice-purple
 		> git checkout develop-microservice-purple
 	- install typescript globally
-		> npm install typescript
+		> npm install -g typescript
 	- install dependencies
 		> npm install
 	- run transpiler

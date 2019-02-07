@@ -67,7 +67,7 @@
 		> pip install msgpack
 	- install python package waitress
 		> pip install waitress
-        - install python package waitress
+        - install python package falcon-cors
 		> pip install falcon-cors
 	- start blue microservice 
 		> python ./server/\_\_init\_\_.py

@@ -67,8 +67,8 @@
 		> pip install msgpack
 	- install python package waitress
 		> pip install waitress
-        - install python package falcon
-                > pip install falcon-cors
+        - install python package waitress
+		> pip install falcon-cors
 	- start blue microservice 
 		> python ./server/\_\_init\_\_.py
 - Step 5 : Setup microservice purple

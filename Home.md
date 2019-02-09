@@ -69,6 +69,8 @@ The front end of the project is developed using Angular 7 : (Branch) - develop-c
 		> cd ./MayDay
 	- checkout branch develop-microservice-blue
 		> git checkout develop-microservice-blue
+        - install pip
+                > python -m pip install -U pip
 	- install python package virtualenv
 		> python -m pip install virtualenv
 	- start python virtual environment

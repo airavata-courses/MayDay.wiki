@@ -124,7 +124,7 @@ The front end of the project is developed using Angular 7 : (Branch) - develop-c
 - Test blue microservice
 	`localhost:8000/test`
 	> should see a OK message on the browser
-- Test blue microservice
+- Test purple microservice
 	`localhost:3000/test`
 	> should see a OK message on the browser
 ## Contacts

@@ -87,7 +87,7 @@ The front end of the project is developed using Angular 7 : (Branch) - develop-c
 		> pip install falcon-cors
 	- start blue microservice 
 		> python ./server/\_\_init\_\_.py
-To test the service you can use the Test blue microservice url given below.
+<br>To test the service you can use the Test blue microservice url given below.
 
 - Step 5 : Setup microservice purple
 	- clone repo airavata-courses/MayDay

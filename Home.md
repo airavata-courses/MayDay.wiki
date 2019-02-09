@@ -22,7 +22,7 @@
  - See recent searches  [[https://img.shields.io/badge/working-yes-brightgreen.svg]]
  - See frequent searches [[https://img.shields.io/badge/working%20-no-red.svg]]
  - Logout [[https://img.shields.io/badge/working-yes-brightgreen.svg]]
- - Search practices [[https://img.shields.io/badge/working-yes-brightgreen.svg]]
+ - Search practices [[https://img.shields.io/badge/working%20-no-red.svg]]
  - Advanced search practices [[https://img.shields.io/badge/working%20-no-red.svg]]
  
 

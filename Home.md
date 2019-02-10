@@ -117,6 +117,7 @@ The front end of the project is developed using Angular 7 : (Branch) - develop-c
 		> npm install
 	- start front end rhino
 		> ng serve
+> At any point of time if you get erros like command not found even after installing npm packages, just export path of that package to $PATH or %PATH%
 ## Testing front end and microservices
 - Test red microservice
 	`localhost:8080/rest/customers/test`

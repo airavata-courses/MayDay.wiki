@@ -119,7 +119,7 @@ The front end of the project is developed using Angular 7 : (Branch) - develop-c
 		> ng serve
 ## Testing front end and microservices
 - Test red microservice
-	`localhost:8080/rest/test`
+	`localhost:8080/rest/customers/test`
 	> should see a OK message on the browser
 - Test blue microservice
 	`localhost:8000/test`

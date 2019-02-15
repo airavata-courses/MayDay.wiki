@@ -56,7 +56,7 @@ The front end of the project is developed using Angular 7 : (Branch) - develop-c
 		> git clone https://github.com/airavata-courses/MayDay.git
 	- change directory to ./MayDay
 		> cd ./MayDay
-	- checkout branch develop-microservice-red
+	- checkout branch microservice-red-release/0.1.0
 		> git checkout develop-microservice-red
 	- change directory to ./com.microservice.red
 		> cd ./com.microservice.red
@@ -67,7 +67,7 @@ The front end of the project is developed using Angular 7 : (Branch) - develop-c
 		> git clone https://github.com/airavata-courses/MayDay.git
 	- change directory to ./MayDay
 		> cd ./MayDay
-	- checkout branch develop-microservice-blue
+	- checkout branch microservice-blue-release/0.1.0
 		> git checkout develop-microservice-blue
 	- install pip
 		> python -m pip install -U pip
@@ -95,7 +95,7 @@ The front end of the project is developed using Angular 7 : (Branch) - develop-c
 	- change directory to ./MayDay
 		> cd ./MayDay
 	- checkout branch develop-microservice-purple
-		> git checkout develop-microservice-purple
+		> git checkout microservice-purple-release/0.1.0
 	- install typescript globally
 		> npm install -g typescript
 	- install dependencies
@@ -110,14 +110,14 @@ The front end of the project is developed using Angular 7 : (Branch) - develop-c
 	- change directory to ./MayDay
 		> cd ./MayDay
 	- checkout branch develop-client-rhino
-		> git checkout develop-client-rhino
+		> git checkout client-rhino-release/0.1.0
 	- install angular cli globally
 		> npm install -g @angular/cli
 	- install dependencies
 		> npm install
 	- start front end rhino
 		> ng serve
-> At any point of time if you get erros like command not found even after installing npm packages, just export path of that package to $PATH or %PATH%
+> At any point of time if you get errors like command not found even after installing npm packages, just export path of that package to $PATH or %PATH%
 ## Testing front end and microservices
 - Test red microservice
 	`localhost:8080/rest/customers/test`

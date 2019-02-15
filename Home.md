@@ -57,7 +57,7 @@ The front end of the project is developed using Angular 7 : (Branch) - develop-c
 	- change directory to ./MayDay
 		> cd ./MayDay
 	- checkout branch microservice-red-release/0.1.0
-		> git checkout develop-microservice-red
+		> git checkout microservice-red-release/0.1.0
 	- change directory to ./com.microservice.red
 		> cd ./com.microservice.red
 	- start red microservice
@@ -68,7 +68,7 @@ The front end of the project is developed using Angular 7 : (Branch) - develop-c
 	- change directory to ./MayDay
 		> cd ./MayDay
 	- checkout branch microservice-blue-release/0.1.0
-		> git checkout develop-microservice-blue
+		> git checkout microservice-blue-release/0.1.0
 	- install pip
 		> python -m pip install -U pip
 	- install python package virtualenv
@@ -94,7 +94,7 @@ The front end of the project is developed using Angular 7 : (Branch) - develop-c
 		> git clone https://github.com/airavata-courses/MayDay.git
 	- change directory to ./MayDay
 		> cd ./MayDay
-	- checkout branch develop-microservice-purple
+	- checkout branch microservice-purple-release/0.1.0
 		> git checkout microservice-purple-release/0.1.0
 	- install typescript globally
 		> npm install -g typescript
@@ -109,7 +109,7 @@ The front end of the project is developed using Angular 7 : (Branch) - develop-c
 		> git clone https://github.com/airavata-courses/MayDay.git
 	- change directory to ./MayDay
 		> cd ./MayDay
-	- checkout branch develop-client-rhino
+	- checkout branch client-rhino-release/0.1.0
 		> git checkout client-rhino-release/0.1.0
 	- install angular cli globally
 		> npm install -g @angular/cli

@@ -42,8 +42,3 @@ The front end of the project is developed using Angular 7 : (Branch) - develop-c
 
 ## Assignment 1 : [Instructions](https://github.com/airavata-courses/MayDay/wiki/Assignment1)
 ## Assignment 2 : [Instructions](https://github.com/airavata-courses/MayDay/wiki/Assignment2)
-
-## Contacts
-- Shashank (shashekh@iu.edu)
-- Arpit (arbansal@iu.edu)
-- Roja (rojraman@iu.edu)

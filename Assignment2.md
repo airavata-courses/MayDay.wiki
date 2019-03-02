@@ -6,7 +6,7 @@
 > red - 149.165.169.159:8080 <br>
 > blue - 149.165.168.77:7000 <br>
 
-<for details on microservice and its description, Please refer Assignment1 wiki>
+<for details on microservice and its description, Please refer [Assignment1](https://github.com/airavata-courses/MayDay/wiki/Assignment1) wiki>
 
 ## Website User Interface and Functionality Enhancements for Milestone 2
 - Login Service Integrated with the front end. Now user can login using Google oath or by signing up with website.

@@ -60,8 +60,12 @@
 
 ### Rhino front - end branch
 **Branch URL**: https://github.com/airavata-courses/MayDay/tree/develop-client-rhino
+
 **Jenkins job**: http://149.165.156.79:8080/job/rhino/
+
 **Test URL**: http://js-168-167.jetstream-cloud.org:4200/
+
+**Pipeline Url**: http://149.165.156.79:8080/job/deploy_pipeline/
 
 ### Purple Gateway microservice branch
 **Branch URL**: https://github.com/airavata-courses/MayDay/tree/develop-microservice-purple
@@ -70,12 +74,16 @@
 
 **Test URL**: http://149.165.169.31:3000/test
 
+**Pipeline Url**: http://149.165.156.79:8080/job/deploy_pipeline/
+
 ### Red Profile management microservice branch
 **Branch URL**: https://github.com/airavata-courses/MayDay/tree/develop-microservice-red
 
 **Jenkins job**: http://149.165.156.79:8080/job/red/
 
 **Test URL**: http://149.165.169.159:8080/
+
+**Pipeline Url**: http://149.165.156.79:8080/job/deploy_pipeline/
 
 ### Blue Search Analysis microservice branch
 **Branch URL**: https://github.com/airavata-courses/MayDay/tree/develop-microservice-blue
@@ -84,17 +92,19 @@
 
 **Test URL**: http://149.165.168.77:7000/test
 
+**Pipeline Url**: http://149.165.156.79:8080/job/deploy_pipeline/
+
 ## Challenges faced heading towards Milestone 2
-* Jenkins master slave configuration was difficult to do because of ssh connection problems, the public and private key configuration was meticulously done to achieve this task.
+* Jenkins master-slave configuration was difficult to do because of ssh connection problems, the public, and private key configuration was meticulously done to achieve this task.
 * Jet-stream instance networking took a while to get a hang of.
 * There were quota exceeded issues but we solved it by raising tickets to jet-stream admin.
-* We faced Cross Origin Request Denial by our micro services, which we fixed by doing much research.
+* We faced Cross-Origin Request Denial by our microservices, which we fixed by doing much research.
 * The location resolver API in front end was not accurate and needed user permission, so had to resort to a more accurate but paid 3rd party API for that.
 * We had database installation and permission issues when we used MySQL and PostgreSQL, we migrated to H2 distributed database that is just a jar file, which can be distributed.
-* Zookeeper integration was very challenging, after going through a lot of documentation and tutorials, we setup zookeeper ensemble but then again needed to change the micro services implementation so that they could support service discovery and registration.
+* Zookeeper integration was very challenging, after going through a lot of documentation and tutorials, we set up zookeeper ensemble but then again needed to change the micro-services implementation so that they could support service discovery and registration.
 * Jenkins kills the jobs after build process is finished, so had to do a little hack so that the process keeps running in the background.
 
-## TODO for future Milsetones
+## TODO for future Milestones
 * Use Kubernetes for fault tolerance and load balancing.
 * Move all 3rd party API to route from Purple micro service gateway.
 * Improve design inconsistencies in Rhino front end.

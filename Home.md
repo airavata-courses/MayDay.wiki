@@ -18,10 +18,7 @@
  - Advanced search doctors [[https://img.shields.io/badge/working%20-no-red.svg]]
  - See Doctors nearby  [[https://img.shields.io/badge/working-yes-brightgreen.svg]]
  - See recent searches  [[https://img.shields.io/badge/working-yes-brightgreen.svg]]
- - Logout [[https://img.shields.io/badge/working-yes-brightgreen.svg]]
- - Search practices [[https://img.shields.io/badge/working%20-no-red.svg]]
- - Advanced search practices [[https://img.shields.io/badge/working%20-no-red.svg]]
- 
+ - Logout [[https://img.shields.io/badge/working-yes-brightgreen.svg]] 
 
 ## Microservices Description
 - develop-microservice-red: (Java) This service is developed for Profile management. Login, Signup and User profile modules will utilize this service. Once the user signs up with the website, the username and other details will be stored in DB and then retrieved for logging in and displaying user profile.

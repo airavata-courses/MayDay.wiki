@@ -28,5 +28,5 @@
 - develop-microservice-blue : (Python Falcon) This service is developed for search analytics. Once the user searches for a keyword, the information is stored and retrieved as part of recent searches or trending search.
 
 
-## Milestone 1 : [Instructions](https://github.com/airavata-courses/MayDay/wiki/Assignment1)
+## Milestone 1 : [Instructions](https://github.com/airavata-courses/MayDay/wiki/Milestone 1)
 ## Milestone 2 : [Instructions](https://github.com/airavata-courses/MayDay/wiki/Assignment2)

@@ -94,6 +94,11 @@
 
 **Pipeline Url**: http://149.165.156.79:8080/job/deploy_pipeline/
 
+### Known issues
+* Advanced search doesn't work.
+* Redeploy cleans up user database.
+
+
 ## Challenges faced heading towards Milestone 2
 * Jenkins master-slave configuration was difficult to do because of ssh connection problems, the public, and private key configuration was meticulously done to achieve this task.
 * Jet-stream instance networking took a while to get a hang of.

@@ -27,11 +27,11 @@
  
 
 ## Microservices Description
-- develop-microservice-red: (Java) This service is developed for Profile management. Login, Signup and User profile modules will utilise this service. Once the user sign up with the website, the username and other details will be stored in DB and then retrieved for logging in and displaying user profile.
+- develop-microservice-red: (Java) This service is developed for Profile management. Login, Signup and User profile modules will utilize this service. Once the user signs up with the website, the username and other details will be stored in DB and then retrieved for logging in and displaying user profile.
 
-- develop-microservice-purple: (Typescript with Node and Express) This service acts as a gateway to "BetterDoctor API" to retrieve information about doctors, practices and other drugs and medical related information".
+- develop-microservice-purple: (Typescript with Node and Express) This service acts as a gateway to "BetterDoctor API" to retrieve information about doctors and their practices as well as their contact information.
 
-- develop-microservice-blue : (Python Falcon) This service is developed for search analytics. Once the user searches for a keyword, the information is stored and retrieved as part of recent searches or trending search. (DB integration is in R&D, currently, a .json file is being used to store data)
+- develop-microservice-blue : (Python Falcon) This service is developed for search analytics. Once the user searches for a keyword, the information is stored and retrieved as part of recent searches or trending search.
 
 ## Website User Interface and Working Functionality for Milestone 1
 The front end of the project is developed using Angular 7 : (Branch) - develop-client-rhino

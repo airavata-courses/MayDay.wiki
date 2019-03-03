@@ -1,5 +1,5 @@
 # Welcome to Sanjeevni !
-> An online portal for searching information about doctors and drugs
+> An online portal for searching information about doctors and their practices.
 
 
 ## Nakpkin Drawing

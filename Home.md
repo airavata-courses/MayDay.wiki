@@ -34,5 +34,5 @@ The front end of the project is developed using Angular 7 : (Branch) - develop-c
 - The user can view doctors nearby on the home screen. Name of the doctor, qualification, and bio is being retrieved from service Purple.
 - On click of "View more", user can see a list of keywords searched previously. This data is being retrieved from service Blue. Automatic rendering of this section is targetted for milestone2.
 
-## Assignment 1 : [Instructions](https://github.com/airavata-courses/MayDay/wiki/Assignment1)
-## Assignment 2 : [Instructions](https://github.com/airavata-courses/MayDay/wiki/Assignment2)
+## Milestone 1 : [Instructions](https://github.com/airavata-courses/MayDay/wiki/Assignment1)
+## Milestone 2 : [Instructions](https://github.com/airavata-courses/MayDay/wiki/Assignment2)

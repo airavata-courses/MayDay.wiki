@@ -1,3 +1,9 @@
+## Website User Interface and Working Functionality for Milestone 1
+The front end of the project is developed using Angular 7 : (Branch) - develop-client-rhino
+- The user can log in using google Oauth
+- The user can search for doctors using the name. - The result will be displayed in console and search result page is targetted for milestone 2
+- The user can view doctors nearby on the home screen. Name of the doctor, qualification, and bio is being retrieved from service Purple.
+- On click of "View more", user can see a list of keywords searched previously. This data is being retrieved from service Blue. Automatic rendering of this section is targetted for milestone2.
 
 ## Installation
 - Step 1 : Software downloads

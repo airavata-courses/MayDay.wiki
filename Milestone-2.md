@@ -23,7 +23,7 @@
 * The doctor search pagination has bug fixes.
 * The doctor entity has a profile popup.
 * A popup created to view practice locations of a doctor.
-* Search History shows the frequently searched words. A number is displayed in the badge above each words
+* Search History shows the frequently searched word. A number is displayed in the badge above each words
 indicating the number of times it has been searched by the current user.
 * The location finder API is changed to more accurate and reliable 3rd party API.
 

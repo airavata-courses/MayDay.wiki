@@ -48,13 +48,12 @@ indicating the number of times it has been searched by the current user.
 
 ### Improvements in Microservices
 * Externalized ports and zookeeper configuration for Red, Blue and Purple micro services.
-* The micro services now have a zookeeper client service running in parallel to main endpoint service.
+* The microservices now have a zookeeper client service running in parallel to main endpoint service.
 * Replaced PostgreSQL and MySQL with H2 distributed Database integration, this avoids the hassle of installing database servers on machines.
 * Blue micro service now communicates with database instead of files.
-* Resolved CORS issue in Blue microservice
-* Resolved CORS issue in Red microservice.
+* Resolved CORS issue in Red, Blue microservice
 * Improved Databases tables in Red microservice.
-* Improved command line args parsing in Purple microservice.
+* Improved command line args parsing in Purple, Blue microservice.
 
 ## Project instructions
 * Log in to Jenkins system 149.165.156.79:8080 with credentials `jenkins_restricted/jenkins_restricted`

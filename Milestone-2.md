@@ -90,7 +90,7 @@ indicating the number of times it has been searched by the current user.
 ### Blue Search Analysis microservice branch
 **Branch URL**: https://github.com/airavata-courses/MayDay/tree/develop-microservice-blue
 
-**Jenkins job**: http://149.165.156.79:8080/job/bue/
+**Jenkins job**: http://149.165.156.79:8080/job/blue/
 
 **Test URL**: http://149.165.168.77:7000/test
 

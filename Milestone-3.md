@@ -112,6 +112,55 @@ Jenkins docker image builder job: http://149.165.156.79:8080/job/docker_image_bu
 
 Jenkins Kubernetes deployer job: http://149.165.156.79:8080/job/kubernetes_deployer/
 
+### Perform load balancing testing on microservices using JMeter
+- Created test plan for 3 and 5 instances of the service. 
+- Measured the throughput against 3000,5000,7000,10000,15000 requests with 100 seconds as ramp-up time. 
+
+### Graph Results
+## 5 instance 
+For 3000 Requests
+![3000 Graph](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/5%20Instances/3000_Graph.JPG)
+
+For 5000 Requests
+![5000 Graph](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/5%20Instances/5000_Graph.JPG)
+
+For 7000 Requests
+![7000 Graph](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/5%20Instances/7000_Graph.JPG)
+
+For 10000 Requests
+![10000 Graph](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/5%20Instances/10000_Graph.JPG)
+
+For 15000 Requests
+![15000 Graph](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/5%20Instances/15000_Graph.JPG)
+
+### Summary Report
+## 5 instance 
+For 3000 Requests
+![3000](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/5%20Instances/3000.JPG)
+
+For 5000 Requests
+![5000](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/5%20Instances/5000.JPG)
+
+For 7000 Requests
+![7000](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/5%20Instances/7000.JPG)
+
+For 10000 Requests
+![10000](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/5%20Instances/10000.JPG)
+
+For 15000 Requests
+![15000](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/5%20Instances/15000.JPG)
+
+
+
+### Summary Results for 5 instances:
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|         3000   | 2.75  |    87.3  |
+|         5000  | 7.36   |    143.6  |
+|         7000  |  22.96 | 201.0  |
+|         10000  |  26.14 | 281.4  |
+|         15000  |  34.24 | 444.8  | 
+
  
 ## Known Issues
 

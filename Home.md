@@ -30,3 +30,4 @@
 
 ## [Milestone 1](https://github.com/airavata-courses/MayDay/wiki/Milestone-1)
 ## [Milestone 2](https://github.com/airavata-courses/MayDay/wiki/Milestone-2)
+## [Milestone 3](https://github.com/airavata-courses/MayDay/wiki/Milestone-3)

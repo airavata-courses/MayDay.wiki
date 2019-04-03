@@ -112,7 +112,7 @@ Jenkins docker image builder job: http://149.165.156.79:8080/job/docker_image_bu
 
 Jenkins Kubernetes deployer job: http://149.165.156.79:8080/job/kubernetes_deployer/
 
-### Perform load balancing testing on microservices using JMeter
+### Performed load balance testing on microservices using JMeter
 - Created test plan for 3 and 5 instances of the service. 
 - Measured the throughput against 3000,5000,7000,10000,15000 requests with 100 seconds as ramp-up time. 
 

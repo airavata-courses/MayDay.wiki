@@ -1,3 +1,7 @@
+## Revised architecture diagram and user stories
+
+Visit [Home](https://github.com/airavata-courses/MayDay/wiki)
+
 ## Task accomplished in this milestone
 -	Containerized each service using Docker
 -	Setup Kubernetes Master-Slave integration

@@ -2,14 +2,14 @@
 
 Visit [Home](https://github.com/airavata-courses/MayDay/wiki)
 
-## Task accomplished in this milestone
--	Containerized each service using Docker
+## Tasks accomplished in this milestone
+-	Containerization of each service using Docker
 -	Setup Kubernetes Master-Slave integration
 -	CI/CD using Apache Jenkins to build, test and deploy containers on Kubernetes Master
 -	Perform load balancing testing on each microservice using JMeter
--	Revamped the look and feel of the website
+-	Modernized look and feel of the website
 
-## Improvements from Project 2
+## Improvements from Milestone 2
 -	We have utilized Kubernetes and Docker to facilitate fault tolerance, high-availability and advanced scaling for the individual services and hence for the entire project.
 -	A single instance of PostgreSQL has been deployed to facilitate storage of user profile information and search details (for analytics) instead of using 2 separate instances of H2 database for the individual microservices (red and blue). 
 -	The purple microservice has improved functionality and is now able to retrieve detailed information about the provider’s practice(s) and location coordinates.
@@ -17,17 +17,17 @@ Visit [Home](https://github.com/airavata-courses/MayDay/wiki)
 -	The project now does not need to be installed manually on one server and can be accessed ubiquitously.
 
 ## Docker
-The 3 microservices (namely for profile management, search analytics and API gateway) along with the front-end have been dockerized.
+The 3 microservices (namely for profile management, search analytics, and API gateway) along with the front-end have been dockerized.
 
 [DockerHub](https://hub.docker.com/)
 
 Docker hub credentials: 
 `sanjeevni/sanjeevni@1234`
 
-Whenever there is a push in the development branch, Jenkins builds the docker images of the corresponding microservice branch and uploads it to docker hub.
+Whenever there is a push in the development branch, Jenkins builds the docker images of the corresponding microservice branch and uploads it to Docker Hub.
 
 ## Kubernetes
-1 kubernetes master has 3 worker nodes. After the Docker Image is built, the master node follows the configuration suggested in the microservice_deployment.yml file (created for each microservice and front end) to deploy 5 replicas of each of them and use the service_discovery.yml file to expose the endpoints being used for the services on the 3 worker nodes. The docker images are pulled from dockerhub by the Kubernetes cluster.
+1 kubernetes master has 3 worker nodes. After the Docker Image is built, the master node follows the configuration suggested in the microservice_deployment.yml file (created for each microservice and front end) to deploy 5 replicas of each of them and use the service_discovery.yml file to expose the endpoints being used for the services on the 3 worker nodes. The docker images are pulled from Docker Hub by the Kubernetes cluster.
 
 To see the details of the Kubernetes configuration, follow the url below:
 
@@ -72,7 +72,7 @@ http://149.165.156.182:30008/test
 http://149.165.156.182:30009/test
 
 
-## Development Branches are as follows
+## Development branches are as follows
 
 ### Rhino front - end branch
 
@@ -113,21 +113,21 @@ Jenkins docker image builder job: http://149.165.156.79:8080/job/docker_image_bu
 Jenkins Kubernetes deployer job: http://149.165.156.79:8080/job/kubernetes_deployer/
 
  
-## Known issues
+## Known Issues
 
-Database has only 1 instance
+- Only a single instance of the database is available at all times
 
-UI form validation does not work perfectly
+- UI form validation does not work perfectly
 
-## Challenges faced
+## Challenges Faced
 
-Moving from H2 to Postgres took some time. We had to spend a lot of effort to get Postgres up on Jetstream instance and to change the connector code for each of the microservice.
+- Moving from H2 to Postgres took quite some time. We had to spend a lot of effort to get Postgres up on Jetstream instance and to change the connector for each of the microservice.
  
-There were issues while trying to configure the Kubernetes cluster as network configuration was tough to accomplish.
+- There were issues while trying to configure the Kubernetes cluster as the required network configuration was tough to accomplish.
 
-Kube Monkey didn’t seem to work on our instances as it didn’t seem to pick up the config.toml from /var/etc/ directory.
+- Kube Monkey didn’t seem to work on our instances as it didn’t pick up the config.toml from /var/etc/ directory.
 
-We had issues while testing our portal with Jmeter wherein a higher number of requests would lead to memory issues. We had to reconfigure postgres server to accommodate these high number of requests coming in. 
+- We had issues while testing our portal with Jmeter wherein a higher number of requests would lead to memory issues. We had to reconfigure the PostgreSQL server to accommodate these high number of requests coming in. 
 
 ## Future Scope
 

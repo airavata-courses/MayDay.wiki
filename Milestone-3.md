@@ -119,6 +119,51 @@ Jenkins Kubernetes deployer job: http://149.165.156.79:8080/job/kubernetes_deplo
 ### Graph Results
 ## 5 instance 
 For 3000 Requests
+![3000 Graph](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/3%20instances/3000_Graph.JPG)
+
+For 5000 Requests
+![5000 Graph](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/3%20instances/5000_Graph.JPG)
+
+For 7000 Requests
+![7000 Graph](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/3%20instances/7000_Graph.JPG)
+
+For 10000 Requests
+![10000 Graph](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/3%20instances/10000_Graph.JPG)
+
+For 15000 Requests
+![15000 Graph](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/3%20instances/15000_Graph.JPG)
+
+### Summary Report
+## 3 instance 
+For 3000 Requests
+![3000](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/3%20instances/3000.JPG)
+
+For 5000 Requests
+![5000](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/3%20instances/5000.JPG)
+
+For 7000 Requests
+![7000](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/3%20instances/7000.JPG)
+
+For 10000 Requests
+![10000](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/3%20instances/10000.JPG)
+
+For 15000 Requests
+![15000](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/3%20instances/15000.JPG)
+
+
+
+### Summary Results for 5 instances:
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|         3000   | 11.46  |    36.0  |
+|         5000  | 52.92   |    46.1  |
+|         7000  |  28.85 | 109.9  |
+|         10000  |  24.89 | 283.3  |
+|         15000  |  35.34 | 444.7  | 
+
+ 
+## 5 instance 
+For 3000 Requests
 ![3000 Graph](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/5%20Instances/3000_Graph.JPG)
 
 For 5000 Requests
@@ -161,7 +206,13 @@ For 15000 Requests
 |         10000  |  26.14 | 281.4  |
 |         15000  |  34.24 | 444.8  | 
 
- 
+
+Improvements which can be made:
+ - Resolve'connection reset' errors in most of our logs due to which the throughputs are low.
+ - The database access also caused a lot of throughputs hindering as 2 of our services to need to access the database connection.
+ - We can solve a few of these requests by making the services more decoupled from each other and reducing the database access by storing as much in the cache as possible. 
+
+
 ## Known Issues
 
 - Only a single instance of the database is available at all times

@@ -152,7 +152,7 @@ For 15000 Requests
 
 
 
-### Summary Results for 5 instances:
+### Summary Results for 3 instances:
 |   Requests	|  Error Rate (%) |  Throughput(per second) 	|
 |:--:	|:---:	|:---:	|
 |         3000   | 11.46  |    36.0  |

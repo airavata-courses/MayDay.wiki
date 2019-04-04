@@ -208,9 +208,7 @@ For 15000 Requests
 
 
 Improvements which can be made:
- - Resolve'connection reset' errors in most of our logs due to which the throughputs are low.
- - The database access also caused a lot of throughputs hindering as 2 of our services to need to access the database connection.
- - We can solve a few of these requests by making the services more decoupled from each other and reducing the database access by storing as much in the cache as possible. 
+ - Resolve 'connection reset' errors in most of our logs due to which the throughputs are low which is due to the database access as 2 of our services to need to access the database connection.
 
 
 ## Known Issues

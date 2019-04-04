@@ -117,7 +117,7 @@ Jenkins Kubernetes deployer job: http://149.165.156.79:8080/job/kubernetes_deplo
 - Measured the throughput against 3000,5000,7000,10000,15000 requests with 100 seconds as ramp-up time. 
 
 ### Graph Results
-## 5 instance 
+## 3 instance 
 For 3000 Requests
 ![3000 Graph](https://github.com/airavata-courses/MayDay/blob/jmeter-test-scripts/3%20instances/3000_Graph.JPG)
 

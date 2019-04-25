@@ -8,7 +8,7 @@ Refer [Home](https://github.com/airavata-courses/MayDay/wiki)
 ## Details 
 
 ### Blue - Green deployment setup on Kubernetes
-For the Blue-Green deployment setup, we created 1 kubernetes master instances each on IU (Blue) and TACC (Green) Servers and ensured that one of them is ahead of the other for every release version. If there is an issue in the new version then the traffic will be routed to the backup deployment.
+For the Blue-Green deployment setup, we created 2 kubernetes clusters, one on IU (Blue) and another on TACC (Green) data centers and ensured that one of them is ahead of the other for every release version. If there is an issue in the green version then the traffic will be routed to the blue deployment.
 
 **IU Kubernetes Master (Blue)**: 149.165.156.182
 

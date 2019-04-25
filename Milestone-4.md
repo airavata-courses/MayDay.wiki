@@ -33,7 +33,8 @@ We have 4 HAProxy frontend setup and each frontend points to 1 HAProxy Backend, 
   
 ### CD/CI to build & deploy Blue, Green Branches for each microservice
 We have Jenkins Pipelines for blue and green deployment which builds and deploys the new code on the server for every microservice.
-Jenkins - http://149.165.156.79:8080 
+
+**Jenkins**: http://149.165.156.79:8080 
 
 `jenkins_restricted/jenkins_restricted`
 

@@ -29,8 +29,77 @@ To log in, select the token option and paste the following:
 We have 4 HAProxy frontend setup and each frontend points to 1 HAProxy Backend, which in turn points to 2 server addresses (IU and TACC).
 
 **HAProxy Dashboard URL**: http://149.165.170.250:8181
+
 **Sanjeevni Front End URL**: http://js-170-250.jetstream-cloud.org:8080/home
-  
+
+#### Following is the haproxy.cfg file.
+ ```
+global
+        maxconn 50000
+        log /dev/log local0
+        chroot /var/lib/haproxy
+        #stats socket /run/haproxy/admin.sock mode 660 level admin
+        user haproxy
+        group haproxy
+
+defaults
+        timeout connect 10s
+        timeout client 30s
+        timeout server 30s
+        log global
+        mode http
+        option httplog
+        maxconn 3000
+
+frontend rhino-fe
+        bind *:8080
+        use_backend rhino-be
+
+
+backend rhino-be
+        balance roundrobin
+        option tcp-check
+        server rhino-blue-server 149.165.156.182:30006 check
+        server rhino-green-server 129.114.16.140:30006 check backup
+
+frontend purple-fe
+        bind *:8081
+        use_backend purple-be
+
+backend purple-be
+        balance roundrobin
+        option tcp-check
+        server purple-blue-server 149.165.156.182:30009 check
+        server purple-green-server 129.114.16.140:30009 check backup
+
+frontend blue-fe
+        bind *:8082
+        use_backend blue-be
+
+backend blue-be
+        balance roundrobin
+        option tcp-check
+        server blue-blue-server 149.165.156.182:30008 check
+        server blue-green-server 129.114.16.140:30008 check backup
+
+frontend red-fe
+        bind *:8083
+        use_backend red-be
+
+backend red-be
+        balance roundrobin
+        option tcp-check
+        server red-blue-server 149.165.156.182:30007 check
+        server red-green-server 129.114.16.140:30007 check backup
+
+listen stats
+        bind *:8181
+        stats enable
+        stats uri /
+        stats hide-version
+        #stats auth someuser:password
+
+``` 
 ### CD/CI to build & deploy Blue, Green Branches for each microservice
 We have Jenkins Pipelines for blue and green deployment which builds and deploys the new code on the server for every microservice.
 

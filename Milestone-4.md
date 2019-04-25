@@ -45,7 +45,12 @@ Jenkins - 149.165.156.79
 We implemented Google OAuth as part of the requirement for Authentication such that user can log in using their Gmail Accounts to login to the website. We are displaying the username and User Profile image on our homepage using Google account details.
 Test URL : http://js-170-250.jetstream-cloud.org:8080/
 
+## Improvement from Milestone 3
+* Enhanced project's Availability and Scalability.
+* Modified UI to make it more understandable and user-friendly. 
+
 ## Challenges faced
+* Setting up HAProxy and creating a setup such that Blue maintains the previous version of Green needed was complicated and needed in-depth research.
 
 
 

@@ -10,7 +10,7 @@
 ## Architecture Diagram
 [[https://github.com/airavata-courses/MayDay/blob/master/arch_diagram.png|alt=architecture]]
 
-[[https://github.com/airavata-courses/MayDay/blob/master/Revised%20Architecture.jpg|alt=architecture]]
+[[https://github.com/airavata-courses/MayDay/blob/master/ArchitectureDiagram.jpg|alt=architecture]]
 
 ## Proposed functionalities
  - Login [[https://img.shields.io/badge/working-yes-brightgreen.svg]]

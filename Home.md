@@ -2,7 +2,7 @@
 > An online portal for searching information about doctors and their practices.
 
 
-## Nakpkin Drawing
+## Napkin Drawing
 [[https://github.com/airavata-courses/MayDay/blob/master/Napkin%20Diagram.png|alt=napkindiagram]]
 
 

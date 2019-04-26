@@ -3,7 +3,7 @@
 
 
 ## Nakpkin Drawing
-[[https://github.com/airavata-courses/MayDay/blob/master/NapkinDiagram_v2.jpg|alt=napkindiagram]]
+[[https://github.com/airavata-courses/MayDay/blob/master/Napkin%20Diagram.png|alt=napkindiagram]]
 
 
 

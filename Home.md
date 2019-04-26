@@ -9,6 +9,8 @@
 
 ## Architecture Diagram
 [[https://github.com/airavata-courses/MayDay/blob/master/Architecture%20Diagram1.jpg|alt=architecture]]
+
+
 [[https://github.com/airavata-courses/MayDay/blob/master/ArchitectureDiagram.jpg|alt=architecture]]
 
 ## Proposed functionalities

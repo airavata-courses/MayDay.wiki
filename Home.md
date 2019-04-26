@@ -18,7 +18,6 @@
  - Signup [[https://img.shields.io/badge/working-yes-brightgreen.svg]]
  - Google Login [[https://img.shields.io/badge/working-yes-brightgreen.svg]]
  - Search doctors by name [[https://img.shields.io/badge/working-yes-brightgreen.svg]]
- - Advanced search doctors [[https://img.shields.io/badge/working%20-no-red.svg]]
  - See Doctors nearby  [[https://img.shields.io/badge/working-yes-brightgreen.svg]]
  - See recent searches  [[https://img.shields.io/badge/working-yes-brightgreen.svg]]
  - Logout [[https://img.shields.io/badge/working-yes-brightgreen.svg]] 

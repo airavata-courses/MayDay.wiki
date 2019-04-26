@@ -1,5 +1,5 @@
-# Welcome to Sanjeevni !
-> An online portal for searching information about doctors and their practices.
+# Welcome to Sanjeevni!
+> An online portal to find information about doctors, their practices and locations.
 
 
 ## Napkin Drawing
